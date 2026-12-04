@@ -1,7 +1,7 @@
 # Lab 6 (Week 7) — Scanning
 
-**Name:** _your name_
-**Class / ID:** _your class / student ID_
+**Name:** Muhammad Hayat Bin Abdullah
+**Class / ID:** L01-B03_52215226009
 **Course:** IKB21004 & IKB21403 — Vulnerability Analysis
 **Task:** Lab 6 — Scanning (Lab A: Nmap · Lab B: Metasploit · Lab C: File Analysis)
 
